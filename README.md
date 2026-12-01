@@ -1,7 +1,7 @@
 # DucyDrive · Official website and support
 
 DucyDrive is a USB drive formatter for Android by MJD Solutions. **All
-supported formatting is permanently free. There are no in-app purchases or
+supported formatting is currently free. There are no in-app purchases or
 subscriptions.**
 
 ## Current release
